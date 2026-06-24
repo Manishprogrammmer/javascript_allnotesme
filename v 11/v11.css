@@ -1,0 +1,7 @@
+div{height: 2000px;
+    width: 2000px ; 
+    background-color: pink;
+display: inline;}
+
+button{ background-color: red;
+display: block;}
